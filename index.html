@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for Brain Auction - a multiplayer party trivia game by GarageX">
+    <title>Privacy Policy — Brain Auction</title>
+
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Privacy Policy — Brain Auction">
+    <meta property="og:description"
+        content="Privacy Policy for Brain Auction - a multiplayer party trivia game by GarageX">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hashemhady.github.io/brain_auction/">
+    <meta property="og:site_name" content="Brain Auction">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Privacy Policy — Brain Auction">
+    <meta name="twitter:description"
+        content="Privacy Policy for Brain Auction - a multiplayer party trivia game by GarageX">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* ===== CSS Reset & Base ===== */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --color-bg: #1A1A2E;
+            --color-bg-secondary: #16213E;
+            --color-bg-card: #0F3460;
+            --color-navy: #0F3460;
+            --color-crimson: #E94560;
+            --color-crimson-dark: #c73a52;
+            --color-text: #E8E8E8;
+            --color-text-muted: #A0A0B8;
+            --color-text-heading: #FFFFFF;
+            --color-border: rgba(233, 69, 96, 0.2);
+            --color-link: #E94560;
+            --color-link-hover: #ff6b84;
+            --sidebar-width: 280px;
+            --header-height: 80px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--color-bg);
+            color: var(--color-text);
+            line-height: 1.7;
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* ===== Scroll Animations ===== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+        }
+
+        /* Staggered delays */
+        .fade-in:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .fade-in:nth-child(2) {
+            animation-delay: 0.15s;
+        }
+
+        .fade-in:nth-child(3) {
+            animation-delay: 0.2s;
+        }
+
+        /* ===== Header ===== */
+        .header {
+            background: linear-gradient(135deg, var(--color-bg-secondary) 0%, var(--color-navy) 50%, var(--color-bg-secondary) 100%);
+            border-bottom: 2px solid var(--color-crimson);
+            padding: 0 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            height: var(--header-height);
+            display: flex;
+            align-items: center;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .header-brand {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .header-icon {
+            font-size: 2rem;
+            line-height: 1;
+        }
+
+        .header-title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--color-text-heading);
+            letter-spacing: -0.02em;
+        }
+
+        .header-title span {
+            color: var(--color-crimson);
+        }
+
+        .header-badge {
+            background: var(--color-crimson);
+            color: white;
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* ===== Hero Section ===== */
+        .hero {
+            background: linear-gradient(180deg, var(--color-navy) 0%, var(--color-bg) 100%);
+            padding: 4rem 2rem 3rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(233, 69, 96, 0.08) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--color-text-heading);
+            margin-bottom: 0.75rem;
+            letter-spacing: -0.03em;
+        }
+
+        .hero h1 span {
+            color: var(--color-crimson);
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--color-text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .hero-meta {
+            margin-top: 1.5rem;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .hero-meta-item {
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+        }
+
+        .hero-meta-item strong {
+            color: var(--color-text);
+        }
+
+        /* ===== Layout ===== */
+        .layout {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap: 2rem;
+            padding: 2rem;
+            position: relative;
+        }
+
+        /* ===== Sidebar / Table of Contents ===== */
+        .sidebar {
+            width: var(--sidebar-width);
+            flex-shrink: 0;
+            position: sticky;
+            top: calc(var(--header-height) + 2rem);
+            height: fit-content;
+            max-height: calc(100vh - var(--header-height) - 4rem);
+            overflow-y: auto;
+        }
+
+        .toc {
+            background: var(--color-bg-secondary);
+            border: 1px solid var(--color-border);
+            border-radius: 12px;
+            padding: 1.5rem;
+        }
+
+        .toc-title {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--color-crimson);
+            margin-bottom: 1rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .toc-list {
+            list-style: none;
+        }
+
+        .toc-list li {
+            margin-bottom: 0.25rem;
+        }
+
+        .toc-list a {
+            display: block;
+            padding: 0.4rem 0.75rem;
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+            text-decoration: none;
+            border-radius: 6px;
+            transition: all 0.2s ease;
+            border-left: 2px solid transparent;
+        }
+
+        .toc-list a:hover {
+            color: var(--color-text);
+            background: rgba(233, 69, 96, 0.08);
+            border-left-color: var(--color-crimson);
+        }
+
+        .toc-list a.active {
+            color: var(--color-crimson);
+            background: rgba(233, 69, 96, 0.1);
+            border-left-color: var(--color-crimson);
+            font-weight: 500;
+        }
+
+        /* ===== Main Content ===== */
+        .main-content {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .policy-section {
+            background: var(--color-bg-secondary);
+            border: 1px solid var(--color-border);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .policy-section:hover {
+            border-color: rgba(233, 69, 96, 0.4);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.25rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .section-icon {
+            font-size: 1.5rem;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+
+        .section-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            background: var(--color-crimson);
+            color: white;
+            font-size: 0.8rem;
+            font-weight: 700;
+            border-radius: 8px;
+            flex-shrink: 0;
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--color-text-heading);
+            letter-spacing: -0.01em;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--color-text-heading);
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        h3:first-of-type {
+            margin-top: 0.5rem;
+        }
+
+        p {
+            margin-bottom: 0.75rem;
+            color: var(--color-text);
+        }
+
+        ul {
+            margin-bottom: 1rem;
+            padding-left: 1.25rem;
+        }
+
+        ul li {
+            margin-bottom: 0.4rem;
+            color: var(--color-text);
+        }
+
+        ul li::marker {
+            color: var(--color-crimson);
+        }
+
+        a {
+            color: var(--color-link);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: var(--color-link-hover);
+            text-decoration: underline;
+        }
+
+        .highlight-box {
+            background: rgba(233, 69, 96, 0.08);
+            border-left: 3px solid var(--color-crimson);
+            padding: 1rem 1.25rem;
+            border-radius: 0 8px 8px 0;
+            margin: 1rem 0;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+            font-size: 0.95rem;
+        }
+
+        .no-data-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: rgba(46, 204, 113, 0.12);
+            color: #2ecc71;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 0.3rem 0.75rem;
+            border-radius: 20px;
+            margin: 0.25rem 0;
+        }
+
+        /* ===== Footer ===== */
+        .footer {
+            background: var(--color-bg-secondary);
+            border-top: 1px solid var(--color-border);
+            padding: 3rem 2rem;
+            margin-top: 2rem;
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .footer-brand {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--color-text-heading);
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-brand span {
+            color: var(--color-crimson);
+        }
+
+        .footer-contact {
+            margin: 1rem 0;
+        }
+
+        .footer-contact a {
+            color: var(--color-crimson);
+            font-weight: 500;
+        }
+
+        .footer-meta {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--color-border);
+        }
+
+        .footer-meta span {
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+        }
+
+        /* ===== Back to Top Button ===== */
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 48px;
+            height: 48px;
+            background: var(--color-crimson);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 1.25rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(233, 69, 96, 0.4);
+            z-index: 50;
+        }
+
+        .back-to-top:hover {
+            background: var(--color-crimson-dark);
+            transform: translateY(-2px);
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* ===== Mobile Navigation Toggle ===== */
+        .mobile-toc-toggle {
+            display: none;
+            position: fixed;
+            bottom: 2rem;
+            left: 2rem;
+            width: 48px;
+            height: 48px;
+            background: var(--color-navy);
+            color: white;
+            border: 2px solid var(--color-crimson);
+            border-radius: 50%;
+            font-size: 1.25rem;
+            cursor: pointer;
+            align-items: center;
+            justify-content: center;
+            z-index: 50;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .mobile-toc-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 200;
+            backdrop-filter: blur(4px);
+        }
+
+        .mobile-toc-overlay.active {
+            display: block;
+        }
+
+        .mobile-toc-panel {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--color-bg-secondary);
+            border-top: 2px solid var(--color-crimson);
+            border-radius: 16px 16px 0 0;
+            padding: 1.5rem;
+            z-index: 201;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+            max-height: 60vh;
+            overflow-y: auto;
+        }
+
+        .mobile-toc-panel.active {
+            transform: translateY(0);
+        }
+
+        .mobile-toc-panel .toc-title {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .mobile-toc-close {
+            background: none;
+            border: none;
+            color: var(--color-text-muted);
+            font-size: 1.25rem;
+            cursor: pointer;
+            padding: 0.25rem;
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 900px) {
+            .sidebar {
+                display: none;
+            }
+
+            .mobile-toc-toggle {
+                display: flex;
+            }
+
+            .layout {
+                padding: 1rem;
+            }
+
+            .hero h1 {
+                font-size: 1.75rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .policy-section {
+                padding: 1.5rem;
+            }
+
+            .header-badge {
+                display: none;
+            }
+
+            .hero-meta {
+                gap: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header {
+                padding: 0 1rem;
+            }
+
+            .header-title {
+                font-size: 1.2rem;
+            }
+
+            .hero {
+                padding: 2.5rem 1rem 2rem;
+            }
+
+            .hero h1 {
+                font-size: 1.5rem;
+            }
+
+            .policy-section {
+                padding: 1.25rem;
+            }
+
+            h2 {
+                font-size: 1.15rem;
+            }
+
+            .footer-meta {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+
+        /* ===== Scrollbar Styling ===== */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--color-bg);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--color-navy);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--color-crimson);
+        }
+
+        /* ===== Print Styles ===== */
+        @media print {
+
+            .header,
+            .sidebar,
+            .back-to-top,
+            .mobile-toc-toggle,
+            .footer {
+                display: none;
+            }
+
+            .layout {
+                display: block;
+            }
+
+            .policy-section {
+                break-inside: avoid;
+                border: 1px solid #ccc;
+                background: white;
+                color: black;
+            }
+
+            body {
+                background: white;
+                color: black;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== Header ===== -->
+    <header class="header" role="banner">
+        <div class="header-inner">
+            <div class="header-brand">
+                <span class="header-icon" aria-hidden="true">🧠</span>
+                <span class="header-title">Brain <span>Auction</span></span>
+            </div>
+            <span class="header-badge">Privacy Policy</span>
+        </div>
+    </header>
+
+    <!-- ===== Hero Section ===== -->
+    <section class="hero" role="banner" aria-label="Privacy Policy introduction">
+        <h1>Privacy <span>Policy</span></h1>
+        <p>Your privacy matters to us. This policy explains how Brain Auction collects, uses, and protects your
+            information.</p>
+        <div class="hero-meta">
+            <span class="hero-meta-item"><strong>Effective Date:</strong> February 25, 2026</span>
+            <span class="hero-meta-item"><strong>Last Updated:</strong> February 25, 2026</span>
+            <span class="hero-meta-item"><strong>App:</strong> Brain Auction (com.garagex.brain_auction)</span>
+        </div>
+    </section>
+
+    <!-- ===== Main Layout ===== -->
+    <div class="layout">
+
+        <!-- Sidebar / Table of Contents -->
+        <aside class="sidebar" role="navigation" aria-label="Table of Contents">
+            <nav class="toc">
+                <div class="toc-title">Table of Contents</div>
+                <ol class="toc-list">
+                    <li><a href="#introduction">Introduction</a></li>
+                    <li><a href="#information-we-collect">Information We Collect</a></li>
+                    <li><a href="#how-we-use">How We Use Your Information</a></li>
+                    <li><a href="#third-party-services">Third-Party Services</a></li>
+                    <li><a href="#data-storage">Data Storage &amp; Security</a></li>
+                    <li><a href="#data-sharing">Data Sharing</a></li>
+                    <li><a href="#your-rights">Your Rights &amp; Choices</a></li>
+                    <li><a href="#childrens-privacy">Children's Privacy</a></li>
+                    <li><a href="#permissions">Permissions</a></li>
+                    <li><a href="#changes">Changes to This Policy</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ol>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" role="main">
+
+            <!-- Section 1: Introduction -->
+            <section id="introduction" class="policy-section fade-in">
+                <div class="section-header">
+                    <span class="section-number">1</span>
+                    <span class="section-icon" aria-hidden="true">👋</span>
+                    <h2>Introduction</h2>
+                </div>
+                <p>Brain Auction is a multiplayer social party trivia game developed by <strong>GarageX</strong>. We are
+                    committed to protecting your privacy and being transparent about how we handle your data.</p>
+                <p>This Privacy Policy explains what information we collect when you use Brain Auction, how we use that
+                    information, who we share it with, and the rights and choices you have regarding your data.</p>
+                <p>By using Brain Auction, you agree to the collection and use of information in accordance with this
+                    policy. If you do not agree with the terms of this policy, please do not use the app.</p>
+                <div class="highlight-box">
+                    <p><strong>In short:</strong> We collect only what's necessary for gameplay. We don't sell your
+                        data, we don't show ads, and we don't track you.</p>
+                </div>
+            </section>
+
+            <!-- Section 2: Information We Collect -->
+            <section id="information-we-collect" class="policy-section fade-in">
+                <div class="section-header">
+                    <span class="section-number">2</span>
+                    <span class="section-icon" aria-hidden="true">📋</span>
+                    <h2>Information We Collect</h2>
+                </div>
+
+                <h3>2a. Account Information</h3>
+                <p>The following information is required for account creation and gameplay:</p>
+                <ul>
+                    <li><strong>Email address</strong> — used for account creation and authentication</li>
+                    <li><strong>Username</strong> — chosen by you as your display name visible to other players</li>
+                    <li><strong>Password</strong> — securely hashed using industry-standard cryptographic methods; we
+                        never store plain text passwords</li>
+                    <li><strong>Google account profile data</strong> (if using Google Sign-In) — your display name and
+                        profile photo URL</li>
+                </ul>
+
+                <h3>2b. Profile Information</h3>
+                <p>You can personalize your in-game profile with:</p>
+                <ul>
+                    <li>Avatar emoji selection</li>
+                    <li>Avatar frame selection</li>
+                    <li>Profile customization preferences</li>
+                </ul>
+
+                <h3>2c. Gameplay Data</h3>
+                <p>During gameplay, we collect data necessary for the game to function:</p>
+                <ul>
+                    <li>Game room participation and room codes</li>
+                    <li>Bids placed during auction rounds</li>
+                    <li>Answers submitted to trivia questions</li>
+                    <li>Bluff submissions and votes in bluff rounds</li>
+                    <li>Round results and scores</li>
+                    <li>Win/loss statistics (total wins, total games played)</li>
+                    <li>Emoji reactions sent during gameplay</li>
+                </ul>
+
+                <h3>2d. Social Data</h3>
+                <ul>
+                    <li><strong>Friends list</strong> — user-initiated friend connections only; we never auto-import
+                        contacts</li>
+                </ul>
+
+                <h3>2e. Local Device Data</h3>
+                <p>The following data is stored <strong>only on your device</strong> and is never sent to our servers:
+                </p>
+                <ul>
+                    <li>Sound enabled/disabled preference</li>
+                    <li>Vibration enabled/disabled preference</li>
+                    <li>Cached question categories for faster loading</li>
+                </ul>
+            </section>
+
+            <!-- Section 3: How We Use Your Information -->
+            <section id="how-we-use" class="policy-section fade-in">
+                <div class="section-header">
+                    <span class="section-number">3</span>
+                    <span class="section-icon" aria-hidden="true">⚙️</span>
+                    <h2>How We Use Your Information</h2>
+                </div>
+                <p>We use the information we collect for the following purposes:</p>
+                <ul>
+                    <li>To create and maintain your account</li>
+                    <li>To enable multiplayer gameplay and real-time game synchronization</li>
+                    <li>To display your profile to other players in game rooms</li>
+                    <li>To maintain your friends list and social connections</li>
+                    <li>To track your game statistics (wins, games played)</li>
+                    <li>To save your preferences for a better experience</li>
+                </ul>
+                <div class="highlight-box">
+                    <p><strong>What we do NOT do with your data:</strong></p>
+                </div>
+                <p>
+                    <span class="no-data-badge">✓ No Advertising</span><br>
+                    We do <strong>NOT</strong> use your data for advertising purposes.
+                </p>
+                <p>
+                    <span class="no-data-badge">✓ No Data Sales</span><br>
+                    We do <strong>NOT</strong> sell your data to third parties.
+                </p>
+                <p>
+                    <span class="no-data-badge">✓ No Tracking</span><br>
+                    We do <strong>NOT</strong> perform behavioral tracking or profiling.
+                </p>
+            </section>
+
+            <!-- Section 4: Third-Party Services -->
+            <section id="third-party-services" class="policy-section fade-in">
+                <div class="section-header">
+                    <span class="section-number">4</span>
+                    <span class="section-icon" aria-hidden="true">🔗</span>
+                    <h2>Third-Party Services</h2>
+                </div>
+                <p>Brain Auction uses the following third-party services:</p>
+
+                <h3>Supabase</h3>
+                <p>We use Supabase as our backend infrastructure for authentication, database storage, and real-time
+                    game synchronization. Supabase processes your account data and gameplay data on our behalf.</p>
+                <p>📄 <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase Privacy
+                        Policy</a></p>
+
+                <h3>Google Sign-In</h3>
+                <p>If you choose to sign in with Google, we receive your display name and profile photo URL from Google.
+                    This is entirely optional — you can also create an account with email and password.</p>
+                <p>📄 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google
+                        Privacy Policy</a></p>
+
+                <h3>Google Fonts</h3>
+                <p>This privacy policy page uses Google Fonts for typography. When you visit this page, your browser may
+                    connect to Google's servers to load font files.</p>
+                <p>📄 <a href="https://developers.google.com/fonts/faq/privacy" target="_blank"
+                        rel="noopener noreferrer">Google Fonts Privacy FAQ</a></p>
+
+                <div class="highlight-box">
+                    <p><strong>Services we do NOT use:</strong></p>
+                </div>
+                <p>
+                    <span class="no-data-badge">✓ No Analytics SDKs</span>
+                    We do not integrate Firebase Analytics, Google Analytics, or any crash reporting tools.
+                </p>
+                <p>
+                    <span class="no-data-badge">✓ No Advertising SDKs</span>
+                    We do not integrate any advertising frameworks or ad networks.
+                </p>
+                <p>
+                    <span class="no-data-badge">✓ No In-App Purchase SDKs</span>
+                    We do not integrate any in-app purchase or payment processing SDKs.
+                </p>
+            </section>
+
+            <!-- Section 5: Data Storage and Security -->
+            <section id="data-storage" class="policy-section fade-in">
+                <div class="section-header">
+                    <span class="section-number">5</span>
+                    <span class="section-icon" aria-hidden="true">🔒</span>
+                    <h2>Data Storage &amp; Security</h2>
+                </div>
+                <p>We take the security of your data seriously and implement industry-standard measures to protect it:
+                </p>
+                <ul>
+                    <li><strong>Cloud Infrastructure</strong> — Your data is stored on Supabase's secure cloud
+                        infrastructure with enterprise-grade security</li>
+                    <li><strong>Password Hashing</strong> — Passwords are cryptographically hashed; we never have access
+                        to your plain text password</li>
+                    <li><strong>Encryption in Transit</strong> — All data transmission between the app and our servers
+                        uses HTTPS/TLS encryption</li>
+                    <li><strong>Secure Authentication</strong> — Authentication tokens are securely managed and
+                        regularly rotated</li>
+                    <li><strong>Industry Standards</strong> — We implement industry-standard security measures to
+                        protect your data from unauthorized access, alteration, disclosure, or destruction</li>
+                </ul>
+                <div class="highlight-box">
+                    <p>While we strive to protect your personal information, no method of transmission over the Internet
+                        or electronic storage is 100% secure. We cannot guarantee absolute security, but we are
+                        committed to maintaining the highest practical standards.</p>
+                </div>
+            </section>
+
+            <!-- Section 6: Data Sharing -->
+            <section id="data-sharing" class="policy-section fade-in">
+                <div class="section-header">
+                    <span class="section-number">6</span>
+                    <span class="section-icon" aria-hidden="true">🤝</span>
+                    <h2>Data Sharing</h2>
+                </div>
+                <p>We are committed to keeping your data private. Here's how we handle data sharing:</p>
+                <ul>
+                    <li>We do <strong>NOT</strong> sell your personal data to anyone</li>
+                    <li>We do <strong>NOT</strong> share your data with advertisers</li>
+                    <li>Your <strong>gameplay data</strong> (username, avatar, scores) is visible to other players in
+                        the same game room — this is essential for multiplayer functionality</li>
+                    <li>Your <strong>username and avatar</strong> are visible to users who have you as a friend</li>
+                    <li>Data may be shared if <strong>required by law</strong> or to protect our legal rights</li>
+                </ul>
+            </section>
+
+            <!-- Section 7: Your Rights and Choices -->
+            <section id="your-rights" class="policy-section fade-in">
+                <div class="section-header">
+                    <span class="section-number">7</span>
+                    <span class="section-icon" aria-hidden="true">✅</span>
+                    <h2>Your Rights &amp; Choices</h2>
+                </div>
+                <p>You have the following rights regarding your personal data:</p>
+                <ul>
+                    <li><strong>Update Your Profile</strong> — You can update your profile information (username,
+                        avatar, frame) at any time within the app</li>
+                    <li><strong>Manage Friends</strong> — You can add or remove friends from your friends list at any
+                        time</li>
+                    <li><strong>Authentication Choice</strong> — You can choose to sign in with email/password or Google
+                        Sign-In; the choice is yours</li>
+                    <li><strong>Account Deletion</strong> — Contact us at <a
+                            href="mailto:garagex.dev@gmail.com">garagex.dev@gmail.com</a> to request complete deletion
+                        of your account and all associated data</li>
+                    <li><strong>Data Portability</strong> — Contact us at <a
+                            href="mailto:garagex.dev@gmail.com">garagex.dev@gmail.com</a> to request a copy of your
+                        personal data</li>
+                </ul>
+                <div class="highlight-box">
+                    <p>We will respond to all data requests within 30 days. For account deletion, all your personal
+                        data, gameplay history, and social connections will be permanently removed from our systems.</p>
+                </div>
+            </section>
+
+            <!-- Section 8: Children's Privacy -->
+            <section id="childrens-privacy" class="policy-section fade-in">
+                <div class="section-header">
+                    <span class="section-number">8</span>
+                    <span class="section-icon" aria-hidden="true">👶</span>
+                    <h2>Children's Privacy</h2>
+                </div>
+                <p>Brain Auction is designed for users aged <strong>16 and older</strong>. We do not knowingly collect
+                    personal information from children under the age of 16.</p>
+                <p>If we discover that we have inadvertently collected data from a child under 16, we will take
+                    immediate steps to delete that information from our servers.</p>
+                <p>If you are a parent or guardian and believe your child has provided us with personal data, please
+                    contact us at <a href="mailto:garagex.dev@gmail.com">garagex.dev@gmail.com</a> so we can take
+                    appropriate action.</p>
+            </section>
+
+            <!-- Section 9: Permissions -->
+            <section id="permissions" class="policy-section fade-in">
+                <div class="section-header">
+                    <span class="section-number">9</span>
+                    <span class="section-icon" aria-hidden="true">📱</span>
+                    <h2>Permissions</h2>
+                </div>
+                <p>Brain Auction requests minimal permissions to function:</p>
+                <ul>
+                    <li><strong>Internet Access</strong> — Required for multiplayer gameplay, account authentication,
+                        and real-time game synchronization</li>
+                </ul>
+                <div class="highlight-box">
+                    <p><strong>We do NOT request access to:</strong> Camera, Microphone, Location, Contacts, Phone,
+                        Storage, or any other sensitive device permissions.</p>
+                </div>
+            </section>
+
+            <!-- Section 10: Changes to This Policy -->
+            <section id="changes" class="policy-section fade-in">
+                <div class="section-header">
+                    <span class="section-number">10</span>
+                    <span class="section-icon" aria-hidden="true">📝</span>
+                    <h2>Changes to This Privacy Policy</h2>
+                </div>
+                <p>We may update this Privacy Policy from time to time to reflect changes in our practices, technology,
+                    legal requirements, or other factors.</p>
+                <p>When we make changes, we will update the "Last Updated" date at the top of this page. We encourage
+                    you to review this Privacy Policy periodically to stay informed about how we are protecting your
+                    data.</p>
+                <p>Your continued use of Brain Auction after any changes to this Privacy Policy constitutes your
+                    acceptance of the updated terms.</p>
+            </section>
+
+            <!-- Section 11: Contact Us -->
+            <section id="contact" class="policy-section fade-in">
+                <div class="section-header">
+                    <span class="section-number">11</span>
+                    <span class="section-icon" aria-hidden="true">📧</span>
+                    <h2>Contact Us</h2>
+                </div>
+                <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices,
+                    please don't hesitate to reach out:</p>
+                <ul>
+                    <li><strong>Email:</strong> <a href="mailto:garagex.dev@gmail.com">garagex.dev@gmail.com</a></li>
+                    <li><strong>Developer:</strong> GarageX</li>
+                </ul>
+                <p>We are committed to resolving any privacy concerns and will respond to your inquiry as promptly as
+                    possible.</p>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-inner">
+            <div class="footer-brand">🧠 Brain <span>Auction</span></div>
+            <p style="color: var(--color-text-muted); font-size: 0.95rem;">A multiplayer social party trivia game</p>
+            <div class="footer-contact">
+                <p>Questions? Reach us at <a href="mailto:garagex.dev@gmail.com">garagex.dev@gmail.com</a></p>
+            </div>
+            <div class="footer-meta">
+                <span>&copy; 2026 GarageX. All rights reserved.</span>
+                <span>Last Updated: February 25, 2026</span>
+                <span>Package: com.garagex.brain_auction</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== Back to Top Button ===== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">↑</button>
+
+    <!-- ===== Mobile TOC Toggle ===== -->
+    <button class="mobile-toc-toggle" id="mobileTocToggle" aria-label="Open table of contents"
+        title="Table of Contents">☰</button>
+
+    <!-- ===== Mobile TOC Overlay ===== -->
+    <div class="mobile-toc-overlay" id="mobileTocOverlay"></div>
+
+    <!-- ===== Mobile TOC Panel ===== -->
+    <div class="mobile-toc-panel" id="mobileTocPanel" role="navigation" aria-label="Table of Contents">
+        <div class="toc-title">
+            <span>Table of Contents</span>
+            <button class="mobile-toc-close" id="mobileTocClose" aria-label="Close table of contents">✕</button>
+        </div>
+        <ol class="toc-list">
+            <li><a href="#introduction" class="mobile-toc-link">1. Introduction</a></li>
+            <li><a href="#information-we-collect" class="mobile-toc-link">2. Information We Collect</a></li>
+            <li><a href="#how-we-use" class="mobile-toc-link">3. How We Use Your Information</a></li>
+            <li><a href="#third-party-services" class="mobile-toc-link">4. Third-Party Services</a></li>
+            <li><a href="#data-storage" class="mobile-toc-link">5. Data Storage &amp; Security</a></li>
+            <li><a href="#data-sharing" class="mobile-toc-link">6. Data Sharing</a></li>
+            <li><a href="#your-rights" class="mobile-toc-link">7. Your Rights &amp; Choices</a></li>
+            <li><a href="#childrens-privacy" class="mobile-toc-link">8. Children's Privacy</a></li>
+            <li><a href="#permissions" class="mobile-toc-link">9. Permissions</a></li>
+            <li><a href="#changes" class="mobile-toc-link">10. Changes to This Policy</a></li>
+            <li><a href="#contact" class="mobile-toc-link">11. Contact Us</a></li>
+        </ol>
+    </div>
+
+    <!-- ===== JavaScript ===== -->
+    <script>
+        // Back to Top button
+        (function () {
+            var backToTopBtn = document.getElementById('backToTop');
+
+            window.addEventListener('scroll', function () {
+                if (window.scrollY > 400) {
+                    backToTopBtn.classList.add('visible');
+                } else {
+                    backToTopBtn.classList.remove('visible');
+                }
+            });
+
+            backToTopBtn.addEventListener('click', function () {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        })();
+
+        // Active TOC highlighting
+        (function () {
+            var sections = document.querySelectorAll('.policy-section');
+            var tocLinks = document.querySelectorAll('.sidebar .toc-list a');
+
+            function updateActiveLink() {
+                var scrollPos = window.scrollY + 150;
+
+                sections.forEach(function (section, index) {
+                    var top = section.offsetTop;
+                    var bottom = top + section.offsetHeight;
+
+                    if (scrollPos >= top && scrollPos < bottom) {
+                        tocLinks.forEach(function (link) {
+                            link.classList.remove('active');
+                        });
+                        if (tocLinks[index]) {
+                            tocLinks[index].classList.add('active');
+                        }
+                    }
+                });
+            }
+
+            window.addEventListener('scroll', updateActiveLink);
+            updateActiveLink();
+        })();
+
+        // Fade-in on scroll
+        (function () {
+            var fadeElements = document.querySelectorAll('.fade-in');
+
+            function checkFade() {
+                fadeElements.forEach(function (el) {
+                    var rect = el.getBoundingClientRect();
+                    if (rect.top < window.innerHeight - 50) {
+                        el.classList.add('visible');
+                    }
+                });
+            }
+
+            window.addEventListener('scroll', checkFade);
+            // Initial check
+            checkFade();
+        })();
+
+        // Mobile TOC
+        (function () {
+            var toggle = document.getElementById('mobileTocToggle');
+            var overlay = document.getElementById('mobileTocOverlay');
+            var panel = document.getElementById('mobileTocPanel');
+            var closeBtn = document.getElementById('mobileTocClose');
+            var mobileLinks = document.querySelectorAll('.mobile-toc-link');
+
+            function openToc() {
+                overlay.classList.add('active');
+                panel.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeToc() {
+                overlay.classList.remove('active');
+                panel.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+
+            toggle.addEventListener('click', openToc);
+            overlay.addEventListener('click', closeToc);
+            closeBtn.addEventListener('click', closeToc);
+
+            mobileLinks.forEach(function (link) {
+                link.addEventListener('click', function () {
+                    closeToc();
+                });
+            });
+        })();
+    </script>
+
+</body>
+
+</html>
